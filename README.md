@@ -1,5 +1,7 @@
 # AI Ticket 智能工单系统
 
+[下载演示视频（MP4，约 156 MiB）](https://github.com/un0122/ai-ticket/releases/download/v1.0.0/AI-Ticket-demo.mp4) · [查看发行版与源码下载](https://github.com/un0122/ai-ticket/releases/tag/v1.0.0)
+
 中文客户服务页与管理工作台。模型通过 OpenAI 兼容的 Chat Completions 接口自行决定是否查订单或支付记录。系统只使用虚构数据，两个业务工具均为只读。
 
 ## 启动
