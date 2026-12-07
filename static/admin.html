@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f9f8ff"><title>管理工作台 · 工单台</title>
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/common.js"></script><script defer src="/static/admin.js"></script>
+</head><body><header><div class="top"><a class="brand" href="/"><span class="stamp"><span class="symbol" aria-hidden="true">confirmation_number</span></span>工单台</a><nav aria-label="主导航"><a href="/" ><span class="symbol" aria-hidden="true">support_agent</span>服务中心</a><a href="/admin" aria-current="page"><span class="symbol" aria-hidden="true">dashboard</span>管理工作台</a></nav></div></header>
+<main>
+  <div class="heading heading-row"><div><h1>管理工作台</h1><p>查看工单、核对分析记录并回复客户。</p></div><button id="refresh" class="ghost"><span class="symbol" aria-hidden="true">refresh</span>刷新列表</button></div>
+  <div id="metrics" class="metrics" role="group" aria-label="工单筛选"></div>
+  <div class="desk"><aside class="card queue">
+    <div class="section-title"><h2><span class="symbol" aria-hidden="true">inbox</span>工单队列</h2></div>
+    <div class="search-box"><span class="symbol" aria-hidden="true">search</span><input id="search" aria-label="搜索工单" placeholder="搜索编号、客户或问题"></div>
+    <div id="list"></div></aside>
+    <section id="detail" class="card detail"><p class="muted">请选择工单。</p></section>
+  </div><div id="toast" role="status" hidden></div>
+</main>
+</body></html>
